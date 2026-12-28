@@ -1,6 +1,6 @@
 {
   "name": "armar-tests",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Crea tests de evaluación para candidatos o empleados, los verifica y los entrega en Word o PDF con su clave.",
   "keywords": [
     "tests",
@@ -11,5 +11,6 @@
   ],
   "author": {
     "name": "RONALDOE"
-  }
+  },
+  "license": "MIT"
 }

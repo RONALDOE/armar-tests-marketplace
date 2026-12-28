@@ -22,3 +22,7 @@ Python 3.12, `pip install python-docx pypdf` y, para crear PDF, LibreOffice.
 > Necesito evaluar a unos vendedores, que dure 15 minutos
 
 Los tests quedan revisados, no validados: ninguno debe ser el único motivo para descartar a una persona.
+
+## Licencia
+
+[MIT](LICENSE)
