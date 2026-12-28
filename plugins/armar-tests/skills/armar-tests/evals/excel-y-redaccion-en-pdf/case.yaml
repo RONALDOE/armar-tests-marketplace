@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: excel-y-redaccion-en-pdf
+expected_outcome: |
+  Entrega en PDF un test donde la redacción pesa más que Excel.

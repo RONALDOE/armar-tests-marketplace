@@ -1,0 +1,14 @@
+{
+  "name": "armar-tests-marketplace",
+  "owner": {
+    "name": "RONALDOE"
+  },
+  "plugins": [
+    {
+      "name": "armar-tests",
+      "source": "./plugins/armar-tests",
+      "description": "Crea tests de evaluación para candidatos o empleados, los verifica y los entrega en Word o PDF con su clave."
+    }
+  ],
+  "description": "Skill para crear, verificar y entregar tests de evaluación en Word o PDF."
+}

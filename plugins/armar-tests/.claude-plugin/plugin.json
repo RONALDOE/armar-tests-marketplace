@@ -1,0 +1,15 @@
+{
+  "name": "armar-tests",
+  "version": "1.0.0",
+  "description": "Crea tests de evaluación para candidatos o empleados, los verifica y los entrega en Word o PDF con su clave.",
+  "keywords": [
+    "tests",
+    "recursos humanos",
+    "reclutamiento",
+    "DISC",
+    "evaluación"
+  ],
+  "author": {
+    "name": "RONALDOE"
+  }
+}

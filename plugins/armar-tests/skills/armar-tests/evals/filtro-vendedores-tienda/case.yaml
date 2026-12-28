@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: filtro-vendedores-tienda
+expected_outcome: |
+  Entrega un test probado en Word y su clave, con supuestos explícitos.

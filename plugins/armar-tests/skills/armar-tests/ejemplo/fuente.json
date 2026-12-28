@@ -1,0 +1,329 @@
+{
+  "title": "Recepcionista de hotel: filtro inicial",
+  "description": "Situaciones, cuentas e información propias de una recepción de hotel. Puedes usar calculadora. Elige una sola respuesta por pregunta.",
+  "duration": 20,
+  "scoring_type": "classic",
+  "corte": 70,
+  "necesidad": "Decidir a quién entrevistar entre muchos postulantes a recepción. Quien rinde maneja una queja sin exceder su autoridad, cobra sin errores y aplica la política escrita.",
+  "supuestos": [
+    "Se aplica en papel, con calculadora y supervisión.",
+    "Se dirige a personas con o sin experiencia previa en hoteles."
+  ],
+  "limites": [
+    "El inglés hablado: compruébalo en la entrevista.",
+    "El trato real con huéspedes: usa una simulación breve con los finalistas."
+  ],
+  "plan": [
+    {
+      "competencia": "Atención al huésped",
+      "preguntas": 4
+    },
+    {
+      "competencia": "Cuentas y cobros",
+      "preguntas": 4
+    },
+    {
+      "competencia": "Comprensión de información escrita",
+      "preguntas": 4
+    }
+  ],
+  "questions": [
+    {
+      "competencia": "Atención al huésped",
+      "dificultad": 1,
+      "text": "Un huésped llega al mostrador mientras atiendes una llamada de una reserva. No hay nadie más en recepción. ¿Qué haces primero?",
+      "options": [
+        {
+          "text": "Cuelgas la llamada y atiendes a quien está presente en el mostrador",
+          "is_correct": false
+        },
+        {
+          "text": "Lo miras, lo saludas con un gesto y le indicas que lo atiendes enseguida",
+          "is_correct": true
+        },
+        {
+          "text": "Le pides que vuelva en unos minutos, cuando termines con la reserva",
+          "is_correct": false
+        },
+        {
+          "text": "Sigues la llamada sin mirarlo para no perder ningún dato de la reserva",
+          "is_correct": false
+        }
+      ],
+      "explicacion": "Reconocer su presencia evita que se sienta ignorado sin perder la reserva. Colgar resuelve una atención a costa de la otra."
+    },
+    {
+      "competencia": "Atención al huésped",
+      "dificultad": 2,
+      "text": "Un huésped reclama, molesto, que su habitación no está lista a las 3:30 p. m., aunque la entrada es a las 3:00 p. m. Limpieza te informa que faltan 20 minutos. Puedes ofrecer una bebida de cortesía, pero no descuentos. ¿Cuál es la mejor respuesta?",
+      "options": [
+        {
+          "text": "Disculparte, decirle que faltan unos 20 minutos y ofrecerle la bebida",
+          "is_correct": true
+        },
+        {
+          "text": "Explicarle que el hotel está lleno y que limpieza hace lo que puede",
+          "is_correct": false
+        },
+        {
+          "text": "Disculparte y decirle que la habitación estará lista en un momento",
+          "is_correct": false
+        },
+        {
+          "text": "Disculparte y prometerle un descuento por la demora en su habitación",
+          "is_correct": false
+        }
+      ],
+      "explicacion": "Reconoce la falla, da un plazo concreto y usa lo que sí está autorizado. La disculpa sin plazo deja la misma incertidumbre, y el descuento excede tu autoridad."
+    },
+    {
+      "competencia": "Atención al huésped",
+      "dificultad": 2,
+      "text": "Una persona llama y pide el número de habitación de un huésped. Dice que es su hermano y que es urgente. ¿Qué haces?",
+      "options": [
+        {
+          "text": "Le das el número de habitación después de que te diga el nombre completo",
+          "is_correct": false
+        },
+        {
+          "text": "Le confirmas que está alojado, pero no le das el número de habitación",
+          "is_correct": false
+        },
+        {
+          "text": "Le dices que no puedes ayudarle con esa solicitud y terminas la llamada",
+          "is_correct": false
+        },
+        {
+          "text": "Ofreces transmitir el mensaje al huésped sin confirmar si está alojado",
+          "is_correct": true
+        }
+      ],
+      "explicacion": "Protege la privacidad y atiende la posible urgencia. Confirmar que está alojado ya revela información del huésped."
+    },
+    {
+      "competencia": "Atención al huésped",
+      "dificultad": 3,
+      "text": "A las 11:00 p. m. llega un huésped con reserva confirmada y el hotel está lleno por una sobreventa. Hay un hotel aliado con disponibilidad y tu supervisor autorizó trasladar huéspedes con los gastos cubiertos. ¿Qué haces primero?",
+      "options": [
+        {
+          "text": "Admites el error del hotel y le presentas el traslado ya resuelto y pagado",
+          "is_correct": true
+        },
+        {
+          "text": "Le dices que su reserva no aparece y le ofreces buscarle otro hotel cercano",
+          "is_correct": false
+        },
+        {
+          "text": "Le ofreces devolverle el dinero para que elija el hotel que más le convenga",
+          "is_correct": false
+        },
+        {
+          "text": "Le pides que espere en el lobby por si se cancela alguna reserva esta noche",
+          "is_correct": false
+        }
+      ],
+      "explicacion": "Asume la responsabilidad y ofrece una solución inmediata y autorizada. Devolver el dinero le deja el problema a medianoche, y negar la reserva es engañarlo."
+    },
+    {
+      "competencia": "Cuentas y cobros",
+      "dificultad": 1,
+      "text": "Una habitación cuesta RD$4,800 por noche, con impuestos incluidos. ¿Cuánto paga un huésped por 3 noches?",
+      "options": [
+        {
+          "text": "RD$13,400",
+          "is_correct": false
+        },
+        {
+          "text": "RD$14,400",
+          "is_correct": true
+        },
+        {
+          "text": "RD$14,800",
+          "is_correct": false
+        },
+        {
+          "text": "RD$9,600",
+          "is_correct": false
+        }
+      ],
+      "explicacion": "Se multiplica la tarifa por las tres noches. El monto menor corresponde a dos noches.",
+      "verificacion": "4800*3"
+    },
+    {
+      "competencia": "Cuentas y cobros",
+      "dificultad": 1,
+      "text": "Un huésped debe RD$3,650 y paga con dos billetes de RD$2,000. ¿Cuánto le devuelves?",
+      "options": [
+        {
+          "text": "RD$250",
+          "is_correct": false
+        },
+        {
+          "text": "RD$1,650",
+          "is_correct": false
+        },
+        {
+          "text": "RD$350",
+          "is_correct": true
+        },
+        {
+          "text": "RD$450",
+          "is_correct": false
+        }
+      ],
+      "explicacion": "Entregó RD$4,000 y se le resta la cuenta. Las otras cifras salen de restar mal o de confundir el total.",
+      "verificacion": "2*2000-3650"
+    },
+    {
+      "competencia": "Cuentas y cobros",
+      "dificultad": 2,
+      "text": "La tarifa es de RD$5,000 por noche. Se aplica un 10% de descuento y, sobre el monto con descuento, un 28% de impuestos y servicio. ¿Cuánto paga el huésped por una noche?",
+      "options": [
+        {
+          "text": "RD$6,400",
+          "is_correct": false
+        },
+        {
+          "text": "RD$4,500",
+          "is_correct": false
+        },
+        {
+          "text": "RD$5,760",
+          "is_correct": true
+        },
+        {
+          "text": "RD$5,900",
+          "is_correct": false
+        }
+      ],
+      "explicacion": "Primero se descuenta y luego se aplica el 28% al resultado. Sumar y restar los porcentajes directamente (18%) da RD$5,900, que es el error habitual.",
+      "verificacion": "5000*0.9*1.28"
+    },
+    {
+      "competencia": "Cuentas y cobros",
+      "dificultad": 3,
+      "text": "Al abrir el turno la caja tenía RD$5,000. Hubo cobros en efectivo por RD$18,300, cobros con tarjeta por RD$22,000 y se pagó en efectivo un taxi de RD$1,200. ¿Cuánto efectivo debe haber al cierre?",
+      "options": [
+        {
+          "text": "RD$23,300",
+          "is_correct": false
+        },
+        {
+          "text": "RD$22,100",
+          "is_correct": true
+        },
+        {
+          "text": "RD$17,100",
+          "is_correct": false
+        },
+        {
+          "text": "RD$44,100",
+          "is_correct": false
+        }
+      ],
+      "explicacion": "Fondo inicial más cobros en efectivo menos el pago del taxi. Los cobros con tarjeta no entran en la caja.",
+      "verificacion": "5000+18300-1200"
+    },
+    {
+      "competencia": "Comprensión de información escrita",
+      "dificultad": 1,
+      "texto": "Política del hotel: la entrada es desde las 3:00 p. m. La entrada anticipada depende de la disponibilidad y cuesta RD$1,500; es gratis para socios Oro. La salida es a las 12:00 m. Hasta las 3:00 p. m. la salida tardía cuesta RD$2,000; después de esa hora se cobra una noche completa.",
+      "options": [
+        {
+          "text": "Nada",
+          "is_correct": false
+        },
+        {
+          "text": "RD$2,000",
+          "is_correct": false
+        },
+        {
+          "text": "Una noche completa",
+          "is_correct": false
+        },
+        {
+          "text": "RD$1,500",
+          "is_correct": true
+        }
+      ],
+      "explicacion": "Es una entrada anticipada con disponibilidad y sin beneficio de socio. Los RD$2,000 corresponden a la salida tardía.",
+      "text": "¿Cuánto paga por entrar a la 1:00 p. m. un huésped que no es socio, si hay disponibilidad?"
+    },
+    {
+      "competencia": "Comprensión de información escrita",
+      "dificultad": 2,
+      "texto": "Política del hotel: la entrada es desde las 3:00 p. m. La entrada anticipada depende de la disponibilidad y cuesta RD$1,500; es gratis para socios Oro. La salida es a las 12:00 m. Hasta las 3:00 p. m. la salida tardía cuesta RD$2,000; después de esa hora se cobra una noche completa.",
+      "options": [
+        {
+          "text": "Pagar RD$1,500 para que le asignen una habitación",
+          "is_correct": false
+        },
+        {
+          "text": "Esperar obligatoriamente hasta las 3:00 p. m. para entrar",
+          "is_correct": false
+        },
+        {
+          "text": "Entrar de inmediato, porque es gratis para los socios Oro",
+          "is_correct": false
+        },
+        {
+          "text": "Esperar a que haya una habitación, sin costo por entrar antes",
+          "is_correct": true
+        }
+      ],
+      "explicacion": "El beneficio elimina el costo, no la condición de disponibilidad. Si se libera una habitación antes de las 3:00 p. m., puede entrar.",
+      "text": "Una socia Oro quiere entrar a las 11:00 a. m., pero no hay habitaciones disponibles. ¿Qué le corresponde?"
+    },
+    {
+      "competencia": "Comprensión de información escrita",
+      "dificultad": 2,
+      "texto": "Política del hotel: la entrada es desde las 3:00 p. m. La entrada anticipada depende de la disponibilidad y cuesta RD$1,500; es gratis para socios Oro. La salida es a las 12:00 m. Hasta las 3:00 p. m. la salida tardía cuesta RD$2,000; después de esa hora se cobra una noche completa.",
+      "options": [
+        {
+          "text": "Una noche completa",
+          "is_correct": false
+        },
+        {
+          "text": "Nada",
+          "is_correct": false
+        },
+        {
+          "text": "RD$2,000",
+          "is_correct": true
+        },
+        {
+          "text": "RD$1,500",
+          "is_correct": false
+        }
+      ],
+      "explicacion": "La gratuidad para socios Oro solo se menciona para la entrada anticipada. A las 2:00 p. m. se aplica la tarifa de salida tardía.",
+      "text": "Un socio Oro quiere salir a las 2:00 p. m. Según el texto, ¿cuánto paga?"
+    },
+    {
+      "competencia": "Comprensión de información escrita",
+      "dificultad": 3,
+      "texto": "Política del hotel: la entrada es desde las 3:00 p. m. La entrada anticipada depende de la disponibilidad y cuesta RD$1,500; es gratis para socios Oro. La salida es a las 12:00 m. Hasta las 3:00 p. m. la salida tardía cuesta RD$2,000; después de esa hora se cobra una noche completa.",
+      "options": [
+        {
+          "text": "RD$11,500",
+          "is_correct": true
+        },
+        {
+          "text": "RD$10,000",
+          "is_correct": false
+        },
+        {
+          "text": "RD$8,500",
+          "is_correct": false
+        },
+        {
+          "text": "RD$6,500",
+          "is_correct": false
+        }
+      ],
+      "explicacion": "Se suman la noche reservada, la entrada anticipada y una noche completa por salir después de las 3:00 p. m. Cobrar RD$2,000 por la salida es aplicar el tramo equivocado.",
+      "verificacion": "5000+1500+5000",
+      "text": "Un huésped que no es socio entró a la 1:00 p. m. y salió a las 4:00 p. m. del día siguiente. La noche cuesta RD$5,000. ¿Cuánto paga en total?"
+    }
+  ]
+}
